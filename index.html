@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZyaaPAY - Pembayaran QRIS</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins',sans-serif;
+        }
+
+        body{
+            background:linear-gradient(135deg,#0f172a,#1d4ed8);
+            min-height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            padding:20px;
+        }
+
+        .card{
+            width:100%;
+            max-width:450px;
+            background:rgba(255,255,255,.1);
+            backdrop-filter:blur(18px);
+            border:1px solid rgba(255,255,255,.2);
+            border-radius:25px;
+            padding:25px;
+            text-align:center;
+            color:#fff;
+            box-shadow:0 15px 40px rgba(0,0,0,.35);
+        }
+
+        h1{
+            font-size:38px;
+            font-weight:800;
+            margin-bottom:10px;
+        }
+
+        p{
+            opacity:.9;
+            margin-bottom:20px;
+        }
+
+        .qris{
+            width:100%;
+            border-radius:18px;
+            border:5px solid #fff;
+            box-shadow:0 0 20px rgba(255,255,255,.35);
+        }
+
+        .info{
+            margin-top:20px;
+            display:flex;
+            flex-direction:column;
+            gap:12px;
+        }
+
+        .box{
+            background:#2563eb;
+            padding:14px;
+            border-radius:15px;
+            font-weight:600;
+        }
+
+        .footer{
+            margin-top:20px;
+            font-size:13px;
+            opacity:.9;
+        }
+
+        button{
+            margin-top:20px;
+            width:100%;
+            padding:15px;
+            border:none;
+            border-radius:15px;
+            background:#3b82f6;
+            color:#fff;
+            font-size:16px;
+            font-weight:700;
+            cursor:pointer;
+            transition:.3s;
+        }
+
+        button:hover{
+            background:#2563eb;
+            transform:translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+
+    <h1>ZyaaPAY</h1>
+
+    <p>Scan QRIS di bawah untuk melakukan pembayaran.</p>
+
+    <img src="https://cdn.phototourl.com/free/2026-07-20-9366a62b-811e-4fd5-839e-3b3ef68ff540.jpg" alt="QRIS ZyaaPAY" class="qris">
+
+    <div class="info">
+
+        <div class="box">
+            📢 WAJIB KIRIM BUKTI TRANSFER
+        </div>
+
+        <div class="box">
+            🏦 Transfer Bank ➜ QR dikenakan biaya +1000
+        </div>
+
+        <div class="box">
+            💙 Tidak ada tambahan admin untuk E-Wallet selain DANA
+        </div>
+
+    </div>
+
+    <button onclick="Download QRIS">Download QRIS</button>
+
+    <div class="footer">
+        © 2026 ZyaaPAY • Pembayaran Aman & Cepat
+    </div>
+
+</div>
+
+<script>
+function downloadQR(){
+    const link=document.createElement('a');
+    link.href='qris.jpg';
+    link.download='QRIS-ZyaaPAY.jpg';
+    link.click();
+}
+</script>
+
+</body>
+</html>
